@@ -2,6 +2,10 @@ import { View, Text, StyleSheet } from "react-native";
 
 import COLORS from "../../constants/COLORS";
 import SPACING from "../../constants/SPACING";
+import AppButton from "../../components/UI/AppButton";
+import AppCard from "../../components/UI/AppCard";
+import AppIconButton from "../../components/UI/AppIconButton";
+import AppInput from "../../components/UI/AppInput";
 
 function DetailsScreen({ route }) {
   const { title, message } = route.params;
@@ -11,6 +15,13 @@ function DetailsScreen({ route }) {
       <Text style={styles.title}>{title}</Text>
 
       <Text style={styles.message}>{message}</Text>
+      <AppButton title="Press" size="sm" />
+      <AppCard>
+        <Text>Nurettin</Text>
+      </AppCard>
+      <AppIconButton icon="calendar" />
+
+      <AppInput />
     </View>
   );
 }

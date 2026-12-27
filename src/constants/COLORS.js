@@ -1,44 +1,44 @@
 const COLORS = {
   // MAIN COLORS
   primary: {
-    main: "#2563EB",
-    light: "#60A5FA",
-    dark: "#1E40AF",
-    contrast: "#FFFFFF",
+    main: "#8E1EA2",
+    light: "#8c4599",
+    dark: "#6b0b7c",
+    contrast: "#c29ac9",
   },
 
   secondary: {
-    main: "#7C3AED",
-    light: "#A78BFA",
-    dark: "#5B21B6",
-    contrast: "#FFFFFF",
+    main: "#C654C3",
+    light: "#cc70c9",
+    dark: "#962292",
+    contrast: "#e49de1",
   },
 
   // SUPPORTING COLORS
   background: {
-    primary: "#FFFFFF",
-    secondary: "#F8FAFC",
-    tertiary: "#F1F5F9",
+    primary: "#FFC0DE",
+    secondary: "#f181b7",
+    tertiary: "#aa4978",
   },
 
   surface: {
-    primary: "#FFFFFF",
-    secondary: "#F8FAFC",
-    elevated: "#FFFFFF",
+    primary: "#FFC0DE",
+    secondary: "#aa8798",
+    elevated: "#cca2b6",
   },
 
   text: {
-    primary: "#0F172A",
-    secondary: "#475569",
-    tertiary: "#94A3B8",
+    primary: "#6366F1",
+    secondary: "#4e50d8",
+    tertiary: "#4244a3",
     disabled: "#CBD5E1",
     inverse: "#FFFFFF",
   },
 
   border: {
-    light: "#E2E8F0",
-    medium: "#CBD5E1",
-    dark: "#94A3B8",
+    light: "#6366F1",
+    medium: "#4e50d8",
+    dark: "#9c9df0",
   },
 
   // ERROR COLORS
